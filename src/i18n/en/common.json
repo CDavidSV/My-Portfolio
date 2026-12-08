@@ -193,7 +193,7 @@
             "subtitle": "Implementation of a LOGO interpreter",
             "description": "This is a collaborative project to develop a LOGO programming language designed to help students learn the basic concepts of programming logic. A set of commands can be entered to move a robot across the screen and create drawings.",
             "icon": "Turtle",
-            "image": "https://user-images.githubusercontent.com/88672259/228347709-cea9194c-845e-482e-9f94-7af26dad21a9.jpg",
+            "image": "/img/logo_language.webp",
             "link": "https://logo.cdavidsv.dev/",
             "github": "https://github.com/CDavidSV/Mini-LOGO-Language",
             "technologies": [
@@ -215,7 +215,7 @@
                 }
             ],
             "github": "https://github.com/CDavidSV/Go-TCP-Chat",
-            "image": "https://github.com/user-attachments/assets/2eb6e536-37cd-44fe-96da-9f60a420831e"
+            "image": "/gif/go_tcp_chat.gif"
         },
         {
             "name": "GopherStore",
