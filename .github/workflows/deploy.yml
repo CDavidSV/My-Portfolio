@@ -7,8 +7,6 @@ permissions:
 on:
   push:
     branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
 
 jobs:
   build:
@@ -43,3 +41,10 @@ jobs:
     - name: Deploy to S3
       run: |
         aws s3 sync ./out s3://cdavidsv/portfolio
+
+    - name: Invalidate CloudFront cache
+      if: github.event_name == 'push'
+      run: |
+        aws cloudfront create-invalidation \
+          --distribution-id ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }} \
+          --paths "/*"
